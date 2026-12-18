@@ -17,6 +17,9 @@ To type check:
 ```bash
 bun check
 ```
+```bash
+bunx prisma migrate dev --name crear_producto
+```
 
 Run `bun fmt` to format the code.
 
