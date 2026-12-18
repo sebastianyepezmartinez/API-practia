@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres-ale
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ale
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: ale_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_ale:/var/lib/postgresql/data
+
+volumes:
+  pgdata_ale:
